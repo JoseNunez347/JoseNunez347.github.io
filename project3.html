@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project 3: Turtle Graphics Scene | Jose Nunez</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><strong>JOSE NUNEZ · CS 110 PORTFOLIO</strong><a href="index.html">← Back to About Me</a></nav></header>
+<main><div class="eyebrow">CS 110 · Selected coursework</div><h1>Project 3: Turtle Graphics Scene</h1><p>Refactoring a turtle graphics scene into reusable functions.</p><section class="panel"><h2>Project overview</h2>
+<p>For Project 3, I refactored my earlier turtle graphics scene. Instead of keeping the drawing in one large function, I separated it into smaller functions for parts such as the grass, house, trees, sun, and clouds.</p>
+<p>I also made some drawing functions reusable by adding position and size parameters. This made it easier to add more objects without repeating the same drawing instructions.</p></section>
+<section class="panel"><h2>What I practiced</h2><ul><li>Breaking a larger program into smaller functions</li><li>Using parameters to reuse drawing code</li><li>Working with loops and turtle movement</li><li>Improving and extending an existing scene</li></ul></section>
+<section class="panel"><h2>Example from the project</h2><pre>def draw_square(t, size, fill_color=None):
+    if fill_color:
+        t.fillcolor(fill_color)
+        t.begin_fill()
+    for _ in range(4):
+        t.forward(size)
+        t.right(90)
+    if fill_color:
+        t.end_fill()</pre>
+<p>This function draws a square of a chosen size and can optionally fill it with a color. Reusing functions like this kept the scene organized.</p></section>
+<a class="back" href="index.html">← Return to About Me</a></main><footer>Jose · CS 110 Project Portfolio</footer></body></html>

@@ -1,64 +1,14 @@
-/* Basic page styling */
-body {
-  background-color: lightblue;
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 30px 16px;
-  color: #172b3a;
-}
-
-main {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 28px;
-  background-color: white;
-  border: 2px solid navy;
-  border-radius: 12px;
-}
-
-h1 {
-  text-align: center;
-  color: #006747;
-}
-
-h2 {
-  color: #006747;
-}
-
-p {
-  color: darkgreen;
-  font-size: 18px;
-  line-height: 1.6;
-}
-
-img {
-  max-width: 300px;
-  width: 100%;
-  display: block;
-  margin: 24px auto;
-  border: 3px solid navy;
-  border-radius: 8px;
-}
-
-ul {
-  background-color: #f0f0f0;
-  padding: 20px 40px;
-  width: 200px;
-  max-width: calc(100% - 80px);
-  margin: 20px auto;
-  line-height: 1.8;
-  border-radius: 8px;
-}
-
-a {
-  color: #004b87;
-  font-weight: bold;
-}
-
-a:hover {
-  color: #006747;
-}
-
-.link {
-  text-align: center;
-}
+/* Shared styles for the CS 110 project pages */
+:root{--background:#f4f7f6;--surface:#fff;--text:#20302e;--muted:#60716d;--accent:#176b5b;--border:#dce7e3}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:var(--text);background:var(--background)}
+header{background:linear-gradient(130deg,#123f39,#176b5b);color:#fff;padding:18px 6%}
+nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:700}nav a:hover{text-decoration:underline}
+main{max-width:1000px;margin:40px auto;padding:0 6%}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15}h2{margin-top:2rem;color:#104d42}
+p{max-width:78ch}.eyebrow{color:#176b5b;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.panel,.metric,.project-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 8px 24px rgba(25,55,48,.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.metric strong{display:block;font-size:1.8rem;color:#176b5b}
+a{color:#176b5b}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#142a27;color:#edf7f3;padding:18px;border-radius:12px;overflow-x:auto}
+footer{text-align:center;color:#60716d;padding:30px} .back{display:inline-block;margin-top:16px;font-weight:700}
